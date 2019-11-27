@@ -1,1 +1,2 @@
-This Wiki is dedicated to my projects and code I work on!!!
+[My YouTube Channel](https://www.youtube.com/channel/UCWQbp3Y0SavzgebRgACfXzw?view_as=subscriber)
+
