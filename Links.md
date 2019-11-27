@@ -1,2 +1,2 @@
-[My YouTube Channel](https://www.youtube.com/channel/UCWQbp3Y0SavzgebRgACfXzw?view_as=subscriber)
+[EV3 Python Home Page](https://sites.google.com/site/ev3python/learn_ev3_python)
 
